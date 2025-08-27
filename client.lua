@@ -2,6 +2,16 @@ local config = lib.require('config')
 local spawnedCanes = {}
 local isDancing = false
 
+DoesEntityExist = DoesEntityExist
+DeleteEntity = DeleteEntity
+GetEntityCoords = GetEntityCoords
+CreateObject = CreateObject
+GetGameTimer = GetGameTimer
+GetGamePool = GetGamePool
+ApplyForceToEntity = ApplyForceToEntity
+SetEntityCoords = SetEntityCoords
+SetEntityRotation = SetEntityRotation
+
 -- yeet da canes
 local function cleanupCanes()
     if #spawnedCanes == 0 then
